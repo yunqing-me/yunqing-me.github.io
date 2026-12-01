@@ -12,7 +12,10 @@
   <meta property="og:description" content="Yunqing Zhao, AI Researcher at Tencent Hy. Multimodal reasoning and generation, with an emphasis on efficient learning and reliable behavior.">
   <meta property="og:url" content="https://yunqing-me.github.io/">
   <meta property="og:image" content="https://yunqing-me.github.io/img/avatar-2026-square.jpg">
-  <link rel="icon" href="img/codie-favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/codie-favicon.ico" sizes="16x16 32x32 48x48" type="image/x-icon">
+  <link rel="icon" href="img/codie-favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="img/codie-favicon.svg?v=code-white-1" sizes="any" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/codie-apple-touch-icon.png" sizes="180x180">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -49,6 +52,7 @@
     .industry-work .resources { margin-top: 8px; }
     .publication { display: grid; grid-template-columns: 160px minmax(0, 1fr); column-gap: 24px; padding: 20px 16px; align-items: center; }
     .highlight { background: #ffffd0; }
+    .publication.highlight + .publication.highlight { margin-top: 12px; }
     .paper-image { display: block; }
     .paper-image img { display: block; width: 160px; height: 120px; object-fit: contain; }
     .paper-media { --media-width: 160px; --static-max-height: 120px; --method-ratio: 1100 / 1222; display: grid; gap: 10px; width: var(--media-width); }
@@ -124,7 +128,8 @@
       .profile-photo { grid-column: 2; grid-row: 1 / span 2; }
       .profile-copy .background, .profile-copy .interests, .contact { grid-column: 1 / -1; }
       .profile p { margin-bottom: 0; }
-      .contact { margin-top: 0; }
+      .contact { margin-top: 0; gap: 8px 14px; }
+      .contact a + a::before { content: none; }
       .publication { grid-template-columns: minmax(0, 1fr); gap: 16px; }
       .publication > .paper-image { width: 100%; justify-self: stretch; }
       .publication > .paper-image img { width: 100%; height: auto; max-height: none; object-fit: contain; object-position: left center; }
